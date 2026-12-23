@@ -95,8 +95,8 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 - Due to the power limitation on the fan motor, the fan did not generate a measurable amount of downforce. It was a cool concept to implement regardless of its effectiveness
 
 
-![CAD1](../SUMo/CAD1.png)
-![CAD2](../SUMo/CAD2.png)
+![CAD1](../SUMo/CAD1.webp)
+![CAD2](../SUMo/CAD2.webp)
 
 ### Test prints
 

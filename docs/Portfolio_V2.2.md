@@ -103,7 +103,7 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 
 # Cooper Union Motorsports: Formula SAE
 
-![Car](Images/car.png)
+![Car](Images/car.jpg)
 #### Body/Cockpit/Safety System Assembly that I Desgined(Excluding frame)
 ![Assembly](Images/ASSEM.png)
 
@@ -174,7 +174,7 @@ The Firewall is made of a sandwich panel of 6 layers of 200 gsm bidirectional ba
   </tr>
 </table>
 
-![FW3](Firewall/FW3.png)
+![FW3](Firewall/FW3.webp)
 
 #### Lasercut Plywood prototype
 <table style="border-collapse: collapse; border: none;">
@@ -253,7 +253,7 @@ The factor of safety for the harness tab is 2.1.
     <td style="border: none;"><img src="Harness/harness4.png" alt="HR4" width="400"/></td>
   </tr>
   <tr>
-    <td colspan="2" style="border: none; text-align: center;"><img src="Harness/harness2.png" alt="HR2" width="500"/></td>
+    <td colspan="2" style="border: none; text-align: center;"><img src="Harness/harness2.webp" alt="HR2" width="500"/></td>
   </tr>
 </table>
 
@@ -322,16 +322,16 @@ Built fully Parametric CAD Model in Onshape with ability to rapidly adjust the f
   - angle of attack at base and tip
 
 
-![CAD1](CFD_Air/CAD_4.png)
+![CAD1](CFD_Air/CAD_4.webp)
 
 
 <table style="border-collapse: collapse; border: none;">
   <tr>
-    <td style="border: none;"><img src="CFD_Air/CAD_1.png" alt="wheel1" width="400"/></td>
+    <td style="border: none;"><img src="CFD_Air/CAD_1.webp" alt="wheel1" width="400"/></td>
     <td style="border: none;"><img src="CFD_Air/CAD_3.png" alt="wheel2" width="400"/></td>
   </tr>
   <tr>
-    <td style="border: none;"><img src="CFD_Air/CAD_2.png" alt="wheel3" width="400"/></td>
+    <td style="border: none;"><img src="CFD_Air/CAD_2.webp" alt="wheel3" width="400"/></td>
     <td style="border: none;"><img src="CFD_Air/CAD_5.png" alt="wheel4" width="400"/></td>
   </tr>
 </table>
@@ -450,8 +450,8 @@ Design an experimental setup to measure acoustic absorption coefficients of pane
 - Due to the power limitation on the fan motor, the fan did not generate a measureable amount of downforce. It was cool concept to implement regardless of its effectiveness
 
 
-![CAD1](SUMo/CAD1.png)
-![CAD2](SUMo/CAD2.png)
+![CAD1](SUMo/CAD1.webp)
+![CAD2](SUMo/CAD2.webp)
 
 ### Test prints
 

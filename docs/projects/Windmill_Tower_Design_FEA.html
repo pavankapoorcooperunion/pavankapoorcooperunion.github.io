@@ -77,5 +77,359 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 <a href="/">← Back to Projects</a>
 </p>
 <h1 id="windmill-tower-design-fea">Windmill Tower Design (FEA)</h1>
+<h3 id="ft-tower-and-base-plate-for-a-9.25-mw-onshore-wind-turbine">525
+ft Tower and Base Plate for a 9.25 MW Onshore Wind Turbine</h3>
+<table class="gallery">
+<tr>
+<td>
+<img src="../Windmill/turbine_model.webp" alt="Final wind turbine tower model"/>
+</td>
+<td>
+<img src="../Windmill/tower_drawing.webp" alt="Tower drawing with section cuts"/>
+</td>
+</tr>
+</table>
+<p>Designed a 525 ft tapered steel tower and bolted base plate for a
+9.25 MW onshore wind turbine. The goal was to use as little steel as
+possible while meeting stress, deflection, buckling, fatigue and
+natural-frequency requirements at a site that swings from −10 °F to 115
+°F. The tower was sized with MATLAB hand calculations and a design-space
+sweep, then verified in ANSYS Workbench (shell FEA, eigenvalue buckling,
+modal analysis) and ANSYS APDL.</p>
+<p><em>ME 408: Computer Aided Engineering, The Cooper Union, Fall 2025.
+Three-person team project. My part: the hand calculations and design
+sweep, meshing and running the tower simulations, and part of the
+report. Teammates handled the base plate.</em></p>
+<h3 id="design-requirements">Design Requirements</h3>
+<ul>
+<li>Carry a 245,000 lbf nacelle and three 15,000 lbf blades (425 ft
+rotor) at the top of the tower</li>
+<li>Wind speed: 70 mph operating, 135 mph extreme</li>
+<li>Site temperature: −10 °F to 115 °F</li>
+<li>Top deflection ≤ H/500 in normal wind and ≤ H/375 in extreme
+wind</li>
+<li>Stress factor of safety ≥ 1.65 on yield, and peak stress below the
+fatigue endurance limit</li>
+<li>Buckling factor of safety ≥ 8</li>
+<li>Natural frequency outside the rotor’s 0.1–0.167 Hz (6–10 rpm) band,
+so the turbine can shut down safely after a blade detachment</li>
+<li>Fastener factor of safety ≥ 6</li>
+</ul>
+<h3 id="final-design">Final Design</h3>
+<div data-align="center">
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th style="text-align: right;">Value</th>
+<th style="text-align: left;">Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tower height</td>
+<td style="text-align: right;">525</td>
+<td style="text-align: left;">ft</td>
+</tr>
+<tr>
+<td>Outer diameter, base</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: left;">ft</td>
+</tr>
+<tr>
+<td>Outer diameter, top</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">ft</td>
+</tr>
+<tr>
+<td>Wall thickness</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: left;">in</td>
+</tr>
+<tr>
+<td>Material</td>
+<td style="text-align: right;">AISI 4140 steel</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td>Tower weight</td>
+<td style="text-align: right;">4,900</td>
+<td style="text-align: left;">tons</td>
+</tr>
+<tr>
+<td>Base plate outer diameter</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: left;">ft</td>
+</tr>
+<tr>
+<td>Anchor bolts</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td>Bolt diameter</td>
+<td style="text-align: right;">6.75</td>
+<td style="text-align: left;">in</td>
+</tr>
+<tr>
+<td>Bolt hole thermal clearance</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">in</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><br><br></p>
+<h3 id="hand-calculations-and-design-space-sweep">Hand Calculations and
+Design-Space Sweep</h3>
+<p>The tower was modeled as a cantilever with wind drag on the tower
+(distributed load) and on the rotor (point load at the hub), plus the
+moment from the rotor’s 32 ft offset from the tower axis. The hand
+calculations covered compressive and bending stress, Euler buckling, top
+deflection, first-mode natural frequency, and thermal growth.</p>
+<p>To minimize mass, the same checks were swept over outer diameters of
+10–80 ft and wall thicknesses of 0.5–12 in. Every geometry that passed
+all the requirements was kept, and its mass was plotted:</p>
+<figure>
+<img src="../Windmill/mass_heatmap.webp"
+alt="Tower mass heatmap against outer diameter and wall thickness" />
+<figcaption aria-hidden="true">Tower mass heatmap against outer diameter
+and wall thickness</figcaption>
+</figure>
+<p>The lightest design the sweep found was a thin-walled tower about 80
+ft across with a 1 in wall (star). In FEA it <strong>failed
+buckling</strong>. Euler column buckling, which the hand calculation
+checks, was not the limit: the thin wall buckled locally as a shell.
+Adding enough internal supports to fix that made it heavier than the
+chosen 40 ft, 4.2 in design (circle). There is a second infeasible
+region at thin walls that beam-theory hand calculations can’t see.</p>
+<h4 id="validating-the-setup">Validating the Setup</h4>
+<p>Before simulating the tapered design, a straight 40 ft diameter, 4 in
+wall cylinder was run in Workbench and compared against the hand
+calculations:</p>
+<div data-align="center">
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right;">Hand Calc</th>
+<th style="text-align: right;">FEA</th>
+<th style="text-align: left;">Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top deflection, normal</td>
+<td style="text-align: right;">0.24</td>
+<td style="text-align: right;">0.28</td>
+<td style="text-align: left;">ft</td>
+</tr>
+<tr>
+<td>Top deflection, extreme</td>
+<td style="text-align: right;">0.88</td>
+<td style="text-align: right;">1.03</td>
+<td style="text-align: left;">ft</td>
+</tr>
+<tr>
+<td>Natural frequency</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.47</td>
+<td style="text-align: left;">Hz</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The results agreed closely, so the same loads and supports were
+carried into the final model.</p>
+<p><br></p>
+<h3 id="tower-fea-ansys-workbench">Tower FEA (ANSYS Workbench)</h3>
+<ul>
+<li>2D shell mesh with 1 ft multizone quad elements (minimum element
+quality 0.848, maximum aspect ratio 1.39)</li>
+<li>Fixed base; nacelle and blade weight and rotor drag applied at the
+top; wind pressure along the tower; gravity</li>
+<li>Four load cases: normal and extreme wind, each at −10 °F and 115 °F,
+with thermal loading from a 52.5 °F installation temperature</li>
+<li>Cold air is denser, so extreme wind at −10 °F was the governing
+case</li>
+</ul>
+<figure>
+<img src="../Windmill/bc_extreme_cold.webp"
+alt="Boundary conditions, extreme wind at −10 °F" />
+<figcaption aria-hidden="true">Boundary conditions, extreme wind at −10
+°F</figcaption>
+</figure>
+<h4 id="deflection">Deflection</h4>
+<table class="gallery">
+<tr>
+<td>
+<img src="../Windmill/deflection_extreme_hot.webp" alt="Deflection, extreme wind at 115 °F"/>
+</td>
+<td>
+<img src="../Windmill/deflection_extreme_cold.webp" alt="Deflection, extreme wind at −10 °F"/>
+</td>
+</tr>
+</table>
+<p>Top deflection in extreme wind reached 1.36 ft at −10 °F against a
+1.40 ft limit, which made deflection the tightest requirement in the
+design. In normal wind it was 0.46 ft against a 1.05 ft limit.</p>
+<h4 id="stress-and-fatigue">Stress and Fatigue</h4>
+<figure>
+<img src="../Windmill/stress_cold.webp"
+alt="von Mises stress, extreme wind at −10 °F" />
+<figcaption aria-hidden="true">von Mises stress, extreme wind at −10
+°F</figcaption>
+</figure>
+<p>Peak von Mises stress was 26.3 ksi, a factor of safety of 3.6 on
+yield. That is well below the 70 ksi endurance limit of 4140 steel, so
+the tower has effectively infinite fatigue life.</p>
+<h4 id="buckling">Buckling</h4>
+<table class="gallery">
+<tr>
+<td>
+<img src="../Windmill/buckling_iso.webp" alt="First buckling mode, isometric view"/>
+</td>
+<td>
+<img src="../Windmill/buckling_detail.webp" alt="First buckling mode, detail near the base"/>
+</td>
+</tr>
+</table>
+<p>Eigenvalue buckling with the extreme-wind, −10 °F case as pre-stress
+gave a first-mode factor of safety of <strong>50.7</strong>, against 8
+required. The mode shape is local shell wrinkling near the base, the
+same failure that ruled out the thin-walled tower from the sweep.</p>
+<h4 id="natural-frequency">Natural Frequency</h4>
+<figure>
+<img src="../Windmill/modal.webp"
+alt="First mode shape from pre-stressed modal analysis" />
+<figcaption aria-hidden="true">First mode shape from pre-stressed modal
+analysis</figcaption>
+</figure>
+<p>Pre-stressed modal analysis put the first mode at 0.51 Hz, well above
+the 0.167 Hz top of the rotor’s excitation band.</p>
+<h4 id="thermal-growth">Thermal Growth</h4>
+<p>Between the 52.5 °F installation temperature and the site extremes,
+the top of the tower rises or drops 3.2 in (0.26 ft). The FEA matched
+the hand calculation exactly.</p>
+<p><br></p>
+<h3 id="base-plate-fea">Base Plate FEA</h3>
+<p><em>Teammates’ work, included for completeness.</em></p>
+<table class="gallery">
+<tr>
+<td>
+<img src="../Windmill/baseplate_drawing.webp" alt="Base plate drawing"/>
+</td>
+<td>
+<img src="../Windmill/baseplate_mesh.webp" alt="Base plate mesh with refinement around bolt holes"/>
+</td>
+</tr>
+</table>
+<ul>
+<li>Loads at the tower base came from an APDL beam model (BEAM188) of
+the full tower under extreme wind</li>
+<li>A half model with a symmetry plane kept the run time down</li>
+<li>Multizone hex mesh at 4 in, refined to 1.2 in around each bolt
+hole</li>
+<li>Compression-only supports under the plate, inside the bolt holes,
+and at the washer faces, with the plate cold-soaked to −10 °F</li>
+</ul>
+<table class="gallery">
+<tr>
+<td>
+<img src="../Windmill/baseplate_stress.webp" alt="Base plate von Mises stress"/>
+</td>
+<td>
+<img src="../Windmill/baseplate_fos.webp" alt="Base plate factor of safety"/>
+</td>
+</tr>
+</table>
+<p>Peak stress was 10.5 ksi at the tower-to-flange connection, for a
+minimum factor of safety of 9.0 in the plate and 2.85 on the weld (30
+ksi design strength).</p>
+<p>The flange grows or shrinks 0.31 in radially across the temperature
+range. Each bolt hole has 1 in of radial clearance, so thermal strain
+doesn’t load the bolts.</p>
+<p><br></p>
+<h3 id="results">Results</h3>
+<div data-align="center">
+<table style="width:100%;">
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 31%" />
+<col style="width: 15%" />
+<col style="width: 8%" />
+</colgroup>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Requirement</th>
+<th style="text-align: right;">Result</th>
+<th style="text-align: center;">Pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top deflection, normal</td>
+<td>≤ 1.05 ft (H/500)</td>
+<td style="text-align: right;">0.46 ft</td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Top deflection, extreme</td>
+<td>≤ 1.40 ft (H/375)</td>
+<td style="text-align: right;">1.36 ft</td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Peak stress, extreme</td>
+<td>≤ 57.6 ksi (FOS 1.65)</td>
+<td style="text-align: right;">26.3 ksi</td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Peak stress vs endurance limit</td>
+<td>&lt; 70 ksi</td>
+<td style="text-align: right;">26.3 ksi</td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Buckling factor of safety</td>
+<td>≥ 8</td>
+<td style="text-align: right;">50.7</td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Natural frequency</td>
+<td>outside 0.1–0.167 Hz</td>
+<td style="text-align: right;">0.51 Hz</td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Fastener factor of safety</td>
+<td>≥ 6</td>
+<td style="text-align: right;">7.7 (hand calc)</td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Base plate factor of safety</td>
+<td>≥ 1.65</td>
+<td style="text-align: right;">9.0</td>
+<td style="text-align: center;">✓</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="takeaways">Takeaways</h3>
+<ul>
+<li>Beam-theory hand calculations miss local shell buckling, so the
+sweep’s lightest design couldn’t actually be built.</li>
+<li>Extreme-wind deflection, not stress, drove the final geometry.</li>
+<li>Splitting the structure into a tower model and a base plate model,
+connected by APDL beam reactions, kept each simulation small.</li>
+</ul>
+<p><br></p>
+<p>More information about this project in the <a
+href="https://drive.google.com/file/d/1-5WSvB5WNQlwNpneJfvLkyxx9BM18D8r/view?usp=sharing">full
+report</a></p>
 </body>
 </html>

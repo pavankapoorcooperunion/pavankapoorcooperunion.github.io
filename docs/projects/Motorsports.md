@@ -75,7 +75,7 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 
 # Cooper Union Motorsports: Formula SAE
 
-![Car](../Images/car.png)
+![Car](../Images/car.jpg)
 #### Body/Cockpit/Safety System assembly that I designed (excluding frame)
 ![Assembly](../Images/ASSEM.png)
 
@@ -141,7 +141,7 @@ The Firewall is made of a sandwich panel of 6 layers of 200 gsm bidirectional ba
   </tr>
 </table>
 
-![FW3](../Firewall/FW3.png)
+![FW3](../Firewall/FW3.webp)
 
 #### Laser-cut plywood prototype
 <table style="border-collapse: collapse; border: none;">
@@ -219,7 +219,7 @@ The factor of safety for the harness tab is 2.1.
     <td style="border: none;"><img src="../Harness/harness4.png" alt="HR4" width="400"/></td>
   </tr>
   <tr>
-    <td colspan="2" style="border: none; text-align: center;"><img src="../Harness/harness2.png" alt="HR2" width="500"/></td>
+    <td colspan="2" style="border: none; text-align: center;"><img src="../Harness/harness2.webp" alt="HR2" width="500"/></td>
   </tr>
 </table>
 

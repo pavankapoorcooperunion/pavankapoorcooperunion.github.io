@@ -77,7 +77,7 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 # Axial Air Compressor CFD
 ### Axial Air Compressor for Turbofan Engine
 
-![](../CFD_Air/CAD_1.png)
+![](../CFD_Air/CAD_1.webp)
 
 Designed and simulated a multi-stage axial compressor capable of achieving a 20:1 pressure ratio at 40,000 ft.  
 Simulations were performed in ANSYS Fluent using detailed stage-by-stage geometry and validated at both altitude and sea-level conditions.
@@ -128,17 +128,17 @@ Built fully Parametric CAD Model in Onshape with ability to rapidly adjust the f
   - angle of attack at base and tip
 
 
-![CAD1](../CFD_Air/CAD_4.png)
+![CAD1](../CFD_Air/CAD_4.webp)
 
 
 <table style="border-collapse: collapse; border: none;">
   <tr>
-    <td style="border: none;"><img src="../CFD_Air/CAD_1.png" alt="wheel1" width="400"/></td>
-    <td style="border: none;"><img src="../CFD_Air/CAD_7.png" alt="wheel2" width="400"/></td>
+    <td style="border: none;"><img src="../CFD_Air/CAD_1.webp" alt="wheel1" width="400"/></td>
+    <td style="border: none;"><img src="../CFD_Air/CAD_7.webp" alt="wheel2" width="400"/></td>
   </tr>
   <tr>
-    <td style="border: none;"><img src="../CFD_Air/CAD_2.png" alt="wheel3" width="400"/></td>
-    <td style="border: none;"><img src="../CFD_Air/CAD_6.png" alt="wheel4" width="400"/></td>
+    <td style="border: none;"><img src="../CFD_Air/CAD_2.webp" alt="wheel3" width="400"/></td>
+    <td style="border: none;"><img src="../CFD_Air/CAD_6.webp" alt="wheel4" width="400"/></td>
   </tr>
 </table>
 
@@ -168,7 +168,7 @@ Built fully Parametric CAD Model in Onshape with ability to rapidly adjust the f
   <br>
   <video src="../CFD_Air/S4_temp_anim.mp4" autoplay loop muted playsinline></video>
   <br>
-  <video src="../CFD_Air/S4_path_anim.mp4" autoplay loop muted playsinline></video>
+  <video src="../CFD_Air/s4_path_anim.mp4" autoplay loop muted playsinline></video>
 </div>
 
 ### Results

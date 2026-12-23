@@ -164,7 +164,9 @@ a.card h3 {
 a.card h3::after {
   content: "→";
   display: inline-block;
-  margin-left: 6px;
+  width: 0;
+  text-indent: 6px;
+  white-space: nowrap;
   color: var(--accent);
   opacity: 0;
   transform: translateX(-4px);
@@ -255,7 +257,7 @@ footer.contact h2 {
   <img class="card-img" src="projects/covers/VTOL_Drone_Wildfire_Response.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="VTOL Drone for Wildfire Response">
   <div class="card-body">
   <h3>VTOL Drone for Wildfire Response</h3>
-  <p>VFS DBVF Competition</p>
+  <p>VFS DBVF Competition · Placed 5th of 20 teams</p>
   </div>
   </a>
   <a class="card" href="projects/Tractive_System_Battery.html">

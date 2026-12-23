@@ -97,31 +97,187 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
 <h3 id="intermediate-manual-machining-independent-study">Intermediate
 Manual Machining Independent Study</h3>
 <p><img src="../Rotary broach/Finished Assembly/RB1.JPG" alt="Finished rotary broach" style="max-width:500px;"></p>
-<p>A self-piloting rotary broach, built from raw stock on a manual lathe
-and mill: a locking ring, shank, body, and spindle machined to tight
-fits and assembled on radial and thrust bearings, holding the hex broach
-bit slightly off-axis so it self-aligns and cuts a clean hexagonal hole
-as the workpiece spins — no separate drive needed.</p>
-<table style="border-collapse: collapse; border: none;">
+<p>A compact rotary broach machined from raw steel bar on a manual lathe
+and mill, as part of the Intermediate Manual Machining Independent Study
+(EID-364A, spring 2026). It’s four machined parts (locking ring, shank,
+body and spindle) running on two radial bearings and a thrust bearing.
+Held in a drill chuck, it cuts hexagonal holes in a spinning
+workpiece.</p>
+<p>Solo project, built to the Hemingway Kits HK2570 compact rotary
+broach plans. I changed the shank design, taking the idea from Stefan
+Gotteswinter’s build of the same kit.</p>
+<h2 id="how-it-works">How It Works</h2>
+<p>The back face of the body is cut 1° off square, so the spindle and
+broach sit tilted 1° to the shank. The spindle spins freely on its
+bearings: when the broach touches the spinning workpiece, it turns along
+with it. Because of the tilt, only one edge of the cutter engages at a
+time, so the hex is cut out a little at a time instead of all at
+once.</p>
+<figure>
+<img src="../Rotary%20broach/assembly_drawing.webp"
+alt="Assembly drawing with exploded view and section" />
+<figcaption aria-hidden="true">Assembly drawing with exploded view and
+section</figcaption>
+</figure>
+<figure>
+<img src="../Rotary%20broach/web/parts_layout.jpg"
+alt="The machined parts laid out in assembly order, from shank to locking ring" />
+<figcaption aria-hidden="true">The machined parts laid out in assembly
+order, from shank to locking ring</figcaption>
+</figure>
+<h2 id="parts-and-machining">Parts and Machining</h2>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 63%" />
+</colgroup>
+<thead>
 <tr>
-<td style="border: none;">
-<img src="../Rotary broach/broach_in_TS.JPG" alt="Rotary broach mounted in the drill chuck" width="400"/>
+<th>Part</th>
+<th>Stock</th>
+<th>Key operations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Locking ring</td>
+<td>7/8” steel bar</td>
+<td>52 TPI external thread single-pointed on the lathe, 10.2 mm bore, 16
+mm face for the bearing race, two 1.6 mm spanner holes, faced flush once
+threaded into the body</td>
+</tr>
+<tr>
+<td>Shank</td>
+<td>1” steel bar + 0.375” hardened dowel pin</td>
+<td>Flange bored to 0.374” for a press fit, 4 mm locating slot, two 3.5
+mm through-holes counterbored 4 mm deep</td>
+</tr>
+<tr>
+<td>Body</td>
+<td>1” steel bar</td>
+<td>Stepped bores for each bearing (11, 18 and 19 mm, each test-fitted),
+52 TPI internal thread, 1° back face, 4 mm key slot, two M3 tapped
+holes</td>
+</tr>
+<tr>
+<td>Spindle</td>
+<td>1” steel bar</td>
+<td>Turned between a collet and a live center to 17.6, 12, 10 and 7 mm,
+reamed and bored to 8 mm for the broach, M4 cross-tapped for the set
+screw</td>
+</tr>
+</tbody>
+</table>
+<table class="gallery">
+<tr>
+<td style="width:50%">
+<img src="../Rotary broach/web/ring_thread.jpg" alt="Locking ring in the 6-jaw chuck after the external thread and bore"/>
 </td>
-<td style="border: none;">
-<img src="../Rotary broach/Pilot_hole.JPG" alt="Pilot hole with lead-in chamfer" width="400"/>
+<td style="width:50%">
+<img src="../Rotary broach/web/body_bore.jpg" alt="Boring and threading the body"/>
 </td>
 </tr>
 <tr>
-<td style="border: none;">
-<img src="../Rotary broach/Hex_cut.JPG" alt="Broaching the hexagonal hole" width="400"/>
+<td>
+<img src="../Rotary broach/web/body_1deg.jpg" alt="Setting the 1 degree face with a digital protractor"/>
 </td>
-<td style="border: none;">
-<img src="../Rotary broach/hex_key.JPG" alt="Allen key test-fit in the broached hex hole" width="400"/>
+<td>
+<img src="../Rotary broach/web/body_tap.jpg" alt="Tapping the M3 holes in the body's back face"/>
 </td>
 </tr>
 </table>
-<p><img src="../Rotary broach/hex_chip.JPG" alt="Hexagonal chip cut by the broach" style="max-width:500px;"></p>
-<p>The hexagonal chip above says it all — clean single-pass cuts,
-verified with an Allen key.</p>
+<p>The 1° face was the riskiest setup, coming after most of the body’s
+machining was done. I set the angle roughly with a digital protractor,
+then checked and adjusted it with a dial indicator. The body was already
+at length, so I painted the face with layout blue and skimmed it with a
+1/2” end mill only until the blue just disappeared. I adjusted the key
+slot width until it was a tight fit on the shank’s slot. The two M3
+holes are offset 0.7 mm toward the high side of the face.</p>
+<h3 id="shank-design-change">Shank: Design Change</h3>
+<p>The plans have a one-piece mild steel shank, but the shank takes a
+beating from being clamped in a drill chuck. I bored the flange to
+0.374” instead and pressed in a 0.375” hardened steel dowel pin,
+salvaged from a broken roundover bit. The flange is 12.7 mm thick
+instead of 6.5 mm to give the press fit more area. That way the features
+are machined in easy-to-cut mild steel, and the part the chuck grips is
+hardened. I added Loctite to the bore as a backup. The press was started
+with the mill quill and finished in the vise.</p>
+<table class="gallery">
+<tr>
+<td style="width:50%">
+<img src="../Rotary broach/web/shank_press.jpg" alt="Pressing the dowel pin into the shank flange"/>
+</td>
+<td style="width:50%">
+<img src="../Rotary broach/web/shank_cbore.jpg" alt="Shank flange after counterboring"/>
+</td>
+</tr>
+<tr>
+<td>
+<img src="../Rotary broach/web/spindle_turn.jpg" alt="Turning the spindle supported by a live center"/>
+</td>
+<td>
+<img src="../Rotary broach/web/spindle_done.jpg" alt="Finished spindle"/>
+</td>
+</tr>
+</table>
+<h2 id="using-it">Using It</h2>
+<p>To test it, I mounted the broach in the tailstock drill chuck and cut
+a hex in a brass part spinning in the lathe. I first drilled a pilot
+hole and added a lead-in chamfer.</p>
+<table class="gallery">
+<tr>
+<td style="width:50%">
+<img src="../Rotary broach/broach_in_TS.JPG" alt="Rotary broach mounted in the drill chuck"/>
+</td>
+<td style="width:50%">
+<img src="../Rotary broach/Pilot_hole.JPG" alt="Pilot hole with lead-in chamfer"/>
+</td>
+</tr>
+<tr>
+<td>
+<img src="../Rotary broach/broach_in_use.jpg" alt="Rotary broach cutting the brass part"/>
+</td>
+<td>
+<img src="../Rotary broach/Hex_cut.JPG" alt="Broached hexagonal hole"/>
+</td>
+</tr>
+<tr>
+<td>
+<img src="../Rotary broach/hex_key.JPG" alt="Allen key test-fit in the broached hex hole"/>
+</td>
+<td>
+<img src="../Rotary broach/hex_chip.JPG" alt="Chips from the hex broach at the bottom of the hole"/>
+</td>
+</tr>
+</table>
+<p>The hex came out clean, and an Allen key fits it. The last photo
+shows the chips the broach left at the bottom of the hole.</p>
+<h2 id="what-went-wrong">What Went Wrong</h2>
+<ul>
+<li><strong>Locking ring, attempt 1:</strong> I didn’t disengage the
+threading tool before backing the carriage out, which destroyed the
+threads.</li>
+<li><strong>Locking ring, attempt 2:</strong> I didn’t lock the Z axis
+while parting. Cutting forces made it drift and the part came out too
+short. The third one worked.</li>
+<li><strong>Thread depth:</strong> I wasn’t sure whether the thread
+depth was radial or diametral, so I cut the external thread to 0.007”
+deep instead of 0.0145”. I made up for it on the body by opening the
+internal thread’s minor diameter to 0.7725” so the ring still threads
+in.</li>
+</ul>
+<h2 id="takeaways">Takeaways</h2>
+<ul>
+<li>Lots of parts with tight fits. Test-fitting each bearing as its bore
+was cut kept errors from stacking up.</li>
+<li>The riskiest setups, like the 1° face, come last, when a mistake
+costs the most machining time. Those deserve the most care.</li>
+<li>The tool works: it cuts clean hex holes, so I can now make custom
+hardware.</li>
+</ul>
+<p>More information about this project in the <a
+href="https://drive.google.com/file/d/12k7lvhOsZVkHeWcsfHF24WQQF1rhIih_/view?usp=sharing">full
+report</a></p>
 </body>
 </html>

@@ -94,3 +94,5 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
 
 # Beta Technologies: Battery R&D Intern
 
+
+![Exploded view of a BETA battery pack. *Image: BETA Technologies website.*](../Beta/beta_pack_exploded.webp)

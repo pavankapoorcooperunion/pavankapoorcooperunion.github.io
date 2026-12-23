@@ -311,8 +311,8 @@ footer.contact h2 {
 <section class="cat">
   <div class="cat-head">
   <span class="cat-dot" style="background:#2563eb"></span>
-  <h2>Simulation</h2>
-  <span class="count">5</span>
+  <h2>Simulation &amp; Analysis</h2>
+  <span class="count">6</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/Axial_Air_Compressor_CFD.html">
@@ -350,14 +350,21 @@ footer.contact h2 {
   <p>Transient thermal FEA</p>
   </div>
   </a>
+  <a class="card" href="projects/Supersonic_Ramjet.html">
+  <img class="card-img" src="projects/covers/Supersonic_Ramjet.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Supersonic Ramjet Engine">
+  <div class="card-body">
+  <h3>Supersonic Ramjet Engine</h3>
+  <p></p>
+  </div>
+  </a>
   </div>
 </section>
 
 <section class="cat">
   <div class="cat-head">
-  <span class="cat-dot" style="background:#64748b"></span>
-  <h2>Fabrication</h2>
-  <span class="count">2</span>
+  <span class="cat-dot" style="background:#a855f7"></span>
+  <h2>Class Projects</h2>
+  <span class="count">5</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/CNC_Machining.html">
@@ -374,16 +381,6 @@ footer.contact h2 {
   <p></p>
   </div>
   </a>
-  </div>
-</section>
-
-<section class="cat">
-  <div class="cat-head">
-  <span class="cat-dot" style="background:#a855f7"></span>
-  <h2>Mini-Class Projects</h2>
-  <span class="count">1</span>
-  </div>
-  <div class="grid">
   <a class="card" href="projects/Cookie_Cutter_Press.html">
   <img class="card-img" src="projects/covers/Cookie_Cutter_Press.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Cookie Cutter Press">
   <div class="card-body">
@@ -391,16 +388,21 @@ footer.contact h2 {
   <p>Custom shape cookie cutter press, two build iterations</p>
   </div>
   </a>
+  <a class="card" href="projects/Autonomous_Mobile_Robot.html">
+  <img class="card-img" src="projects/covers/Autonomous_Mobile_Robot.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Autonomous Mobile Robot">
+  <div class="card-body">
+  <h3>Autonomous Mobile Robot</h3>
+  <p></p>
   </div>
-</section>
-
-<section class="cat">
-  <div class="cat-head">
-  <span class="cat-dot" style="background:#14b8a6"></span>
-  <h2>Personal Projects</h2>
-  <span class="count">0</span>
+  </a>
+  <a class="card" href="projects/Speaker_Design.html">
+  <img class="card-img" src="projects/covers/Speaker_Design.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Speaker Design">
+  <div class="card-body">
+  <h3>Speaker Design</h3>
+  <p></p>
   </div>
-  <p class="empty-note">More to come.</p>
+  </a>
+  </div>
 </section>
 
 <footer class="contact">

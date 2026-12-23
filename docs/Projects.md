@@ -243,7 +243,7 @@ footer.contact h2 {
   <div class="cat-head">
   <span class="cat-dot" style="background:#ef4444"></span>
   <h2>Featured Projects</h2>
-  <span class="count">5</span>
+  <span class="count">3</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/CNC_Lathe_Retrofit.html">
@@ -260,6 +260,7 @@ footer.contact h2 {
   <p>VFS DBVF Competition · Placed 5th of 20 teams</p>
   </div>
   </a>
+  <!-- hidden until written
   <a class="card" href="projects/Tractive_System_Battery.html">
   <img class="card-img" src="projects/covers/Tractive_System_Battery.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Tractive System Battery">
   <div class="card-body">
@@ -267,18 +268,12 @@ footer.contact h2 {
   <p></p>
   </div>
   </a>
+  -->
   <a class="card" href="projects/Motorsports.html">
   <img class="card-img" src="projects/covers/Motorsports.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Cooper Union Motorsports: Formula SAE">
   <div class="card-body">
   <h3>Cooper Union Motorsports: Formula SAE</h3>
   <p>Nosecone, firewall, anti-intrusion plate, harness tabs, drivetrain &amp; accumulator mounting</p>
-  </div>
-  </a>
-  <a class="card" href="projects/Sumo_Robot.html">
-  <img class="card-img" src="projects/covers/Sumo_Robot.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Sumo Robot Project">
-  <div class="card-body">
-  <h3>Sumo Robot Project</h3>
-  <p>Custom overmolded wheels, ground-effect downforce fan, 3D printed chassis</p>
   </div>
   </a>
   </div>
@@ -312,7 +307,7 @@ footer.contact h2 {
   <div class="cat-head">
   <span class="cat-dot" style="background:#2563eb"></span>
   <h2>Simulation &amp; Analysis</h2>
-  <span class="count">6</span>
+  <span class="count">5</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/Axial_Air_Compressor_CFD.html">
@@ -350,6 +345,7 @@ footer.contact h2 {
   <p>Transient thermal FEA</p>
   </div>
   </a>
+  <!-- hidden until written
   <a class="card" href="projects/Supersonic_Ramjet.html">
   <img class="card-img" src="projects/covers/Supersonic_Ramjet.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Supersonic Ramjet Engine">
   <div class="card-body">
@@ -357,6 +353,7 @@ footer.contact h2 {
   <p></p>
   </div>
   </a>
+  -->
   </div>
 </section>
 
@@ -364,7 +361,7 @@ footer.contact h2 {
   <div class="cat-head">
   <span class="cat-dot" style="background:#a855f7"></span>
   <h2>Class Projects</h2>
-  <span class="count">5</span>
+  <span class="count">4</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/CNC_Machining.html">
@@ -388,6 +385,7 @@ footer.contact h2 {
   <p>Custom shape cookie cutter press, two build iterations</p>
   </div>
   </a>
+  <!-- hidden until written
   <a class="card" href="projects/Autonomous_Mobile_Robot.html">
   <img class="card-img" src="projects/covers/Autonomous_Mobile_Robot.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Autonomous Mobile Robot">
   <div class="card-body">
@@ -395,11 +393,21 @@ footer.contact h2 {
   <p></p>
   </div>
   </a>
+  -->
+  <!-- hidden until written
   <a class="card" href="projects/Speaker_Design.html">
   <img class="card-img" src="projects/covers/Speaker_Design.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Speaker Design">
   <div class="card-body">
   <h3>Speaker Design</h3>
   <p></p>
+  </div>
+  </a>
+  -->
+  <a class="card" href="projects/Sumo_Robot.html">
+  <img class="card-img" src="projects/covers/Sumo_Robot.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Sumo Robot Project">
+  <div class="card-body">
+  <h3>Sumo Robot Project</h3>
+  <p>Custom overmolded wheels, ground-effect downforce fan, 3D printed chassis</p>
   </div>
   </a>
   </div>

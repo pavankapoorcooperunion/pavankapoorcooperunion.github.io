@@ -94,3 +94,7 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
 
 # Tesla: Battery Engineering Intern
 
+
+![Cybertruck battery pack ancillary bay ("penthouse"). *Image: [Tesla Cybertruck Service Manual](https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-10164799-7B16-430B-A87E-E232BB591057.html){target="_blank" rel="noopener"}.*](../Tesla/penthouse_service_manual.webp)
+
+![The same bay from a teardown of the pack. *Image: Caresoft teardown.*](../Tesla/penthouse_teardown.webp)

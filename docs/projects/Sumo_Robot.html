@@ -69,6 +69,24 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 
 
 
+figcaption { text-align: center; }
+
+/* data tables (not image grids): centered, padded, light rules */
+table:not(.gallery):not(:has(img)) { border-collapse: collapse; margin: 16px auto; }
+table:not(.gallery):not(:has(img)) th,
+table:not(.gallery):not(:has(img)) td { padding: 6px 16px; border-bottom: 1px solid #e5e7eb; }
+table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
+@media (prefers-color-scheme: dark) {
+  table:not(.gallery):not(:has(img)) td { border-bottom-color: #3a3a40; }
+  table:not(.gallery):not(:has(img)) th { border-bottom-color: #5a5a62; }
+}
+/* phone-width tweaks */
+@media (max-width: 600px) {
+  table:not(.gallery):not(:has(img)) th,
+  table:not(.gallery):not(:has(img)) td { padding: 5px 6px; font-size: 0.9em; }
+  figure img[style*="width"] { width: 85% !important; }
+}
+
 .back-link { margin: 0 0 22px; }
 .back-link a { font-size: 0.9rem; text-decoration: none; }
 .back-link a:hover { text-decoration: underline; }
@@ -103,8 +121,8 @@ limit of 5lbs since the robot was weighed with the fan turned off.</li>
 generate a measurable amount of downforce. It was a cool concept to
 implement regardless of its effectiveness</li>
 </ul>
-<p><img src="../SUMo/CAD1.webp" alt="CAD1" /> <img src="../SUMo/CAD2.webp"
-alt="CAD2" /></p>
+<p><img src="../SUMo/CAD1.webp" alt="CAD1" /> <img
+src="../SUMo/CAD2.webp" alt="CAD2" /></p>
 <h3 id="test-prints">Test prints</h3>
 <table style="border-collapse: collapse; border: none;">
 <tr>

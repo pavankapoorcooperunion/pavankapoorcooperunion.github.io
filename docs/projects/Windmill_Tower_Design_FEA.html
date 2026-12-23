@@ -69,6 +69,24 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 
 
 
+figcaption { text-align: center; }
+
+/* data tables (not image grids): centered, padded, light rules */
+table:not(.gallery):not(:has(img)) { border-collapse: collapse; margin: 16px auto; }
+table:not(.gallery):not(:has(img)) th,
+table:not(.gallery):not(:has(img)) td { padding: 6px 16px; border-bottom: 1px solid #e5e7eb; }
+table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
+@media (prefers-color-scheme: dark) {
+  table:not(.gallery):not(:has(img)) td { border-bottom-color: #3a3a40; }
+  table:not(.gallery):not(:has(img)) th { border-bottom-color: #5a5a62; }
+}
+/* phone-width tweaks */
+@media (max-width: 600px) {
+  table:not(.gallery):not(:has(img)) th,
+  table:not(.gallery):not(:has(img)) td { padding: 5px 6px; font-size: 0.9em; }
+  figure img[style*="width"] { width: 85% !important; }
+}
+
 .back-link { margin: 0 0 22px; }
 .back-link a { font-size: 0.9rem; text-decoration: none; }
 .back-link a:hover { text-decoration: underline; }
@@ -254,7 +272,7 @@ with thermal loading from a 52.5 °F installation temperature</li>
 case</li>
 </ul>
 <figure>
-<img src="../Windmill/bc_extreme_cold.webp"
+<img src="../Windmill/bc_extreme_cold.webp" style="width:50.0%"
 alt="Boundary conditions, extreme wind at −10 °F" />
 <figcaption aria-hidden="true">Boundary conditions, extreme wind at −10
 °F</figcaption>
@@ -275,7 +293,7 @@ alt="Boundary conditions, extreme wind at −10 °F" />
 design. In normal wind it was 0.46 ft against a 1.05 ft limit.</p>
 <h4 id="stress-and-fatigue">Stress and Fatigue</h4>
 <figure>
-<img src="../Windmill/stress_cold.webp"
+<img src="../Windmill/stress_cold.webp" style="width:50.0%"
 alt="von Mises stress, extreme wind at −10 °F" />
 <figcaption aria-hidden="true">von Mises stress, extreme wind at −10
 °F</figcaption>
@@ -300,7 +318,7 @@ required. The mode shape is local shell wrinkling near the base, the
 same failure that ruled out the thin-walled tower from the sweep.</p>
 <h4 id="natural-frequency">Natural Frequency</h4>
 <figure>
-<img src="../Windmill/modal.webp"
+<img src="../Windmill/modal.webp" style="width:50.0%"
 alt="First mode shape from pre-stressed modal analysis" />
 <figcaption aria-hidden="true">First mode shape from pre-stressed modal
 analysis</figcaption>

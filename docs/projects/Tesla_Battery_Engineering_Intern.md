@@ -67,6 +67,24 @@ table.gallery img { width:100% !important; height:auto !important; border-radius
 
 
 
+figcaption { text-align: center; }
+
+/* data tables (not image grids): centered, padded, light rules */
+table:not(.gallery):not(:has(img)) { border-collapse: collapse; margin: 16px auto; }
+table:not(.gallery):not(:has(img)) th,
+table:not(.gallery):not(:has(img)) td { padding: 6px 16px; border-bottom: 1px solid #e5e7eb; }
+table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
+@media (prefers-color-scheme: dark) {
+  table:not(.gallery):not(:has(img)) td { border-bottom-color: #3a3a40; }
+  table:not(.gallery):not(:has(img)) th { border-bottom-color: #5a5a62; }
+}
+/* phone-width tweaks */
+@media (max-width: 600px) {
+  table:not(.gallery):not(:has(img)) th,
+  table:not(.gallery):not(:has(img)) td { padding: 5px 6px; font-size: 0.9em; }
+  figure img[style*="width"] { width: 85% !important; }
+}
+
 .back-link { margin: 0 0 22px; }
 .back-link a { font-size: 0.9rem; text-decoration: none; }
 .back-link a:hover { text-decoration: underline; }

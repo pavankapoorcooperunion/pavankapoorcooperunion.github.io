@@ -170,4 +170,4 @@ The hand calculation was conservative: the simulation met the target with 17% le
 - Hand calculations set the starting size, and simulation trimmed it.
 - Air-side convection limits the heat transfer. Fins on the pipes would be the next step to shrink and lighten the design.
 
-More information about this project in the [full report](https://drive.google.com/file/d/1VCqYSP_IjIPGORkPQzzPSxOdVdTBt5YO/view?usp=sharing) and the [original assignment](https://drive.google.com/file/d/1451Hp0TVWpOrE3E7IqUipj_E0lH5_nzk/view?usp=sharing).
+More information about this project in the [full report](https://drive.google.com/file/d/1VCqYSP_IjIPGORkPQzzPSxOdVdTBt5YO/view?usp=sharing){target="_blank" rel="noopener"} and the [original assignment](https://drive.google.com/file/d/1451Hp0TVWpOrE3E7IqUipj_E0lH5_nzk/view?usp=sharing){target="_blank" rel="noopener"}.

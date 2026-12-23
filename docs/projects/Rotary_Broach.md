@@ -179,4 +179,4 @@ The hex came out clean, and an Allen key fits it. The last photo shows the chips
 - The riskiest setups, like the 1° face, come last, when a mistake costs the most machining time. Those deserve the most care.
 - The tool works: it cuts clean hex holes, so I can now make custom hardware.
 
-More information about this project in the [full report](https://drive.google.com/file/d/12k7lvhOsZVkHeWcsfHF24WQQF1rhIih_/view?usp=sharing)
+More information about this project in the [full report](https://drive.google.com/file/d/12k7lvhOsZVkHeWcsfHF24WQQF1rhIih_/view?usp=sharing){target="_blank" rel="noopener"}

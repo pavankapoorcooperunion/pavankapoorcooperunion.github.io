@@ -174,4 +174,4 @@ With a point load, the largest deflection always shows up at leg 4. That comes f
 - The 678 kg design has a lot of margin, especially in buckling, so the legs and frame could be lightened in another iteration.
 - Supports that only stop rigid-body motion still shape the results. Know which displacements come from the constraints.
 
-More information about this project in the [full report](https://drive.google.com/file/d/1dQCCjXycUBAJTBsOkgYJsitW8fW3preJ/view?usp=sharing)
+More information about this project in the [full report](https://drive.google.com/file/d/1dQCCjXycUBAJTBsOkgYJsitW8fW3preJ/view?usp=sharing){target="_blank" rel="noopener"}

@@ -259,4 +259,4 @@ The flange grows or shrinks 0.31 in radially across the temperature range. Each 
 
 <br>
 
-More information about this project in the [full report](https://drive.google.com/file/d/1-5WSvB5WNQlwNpneJfvLkyxx9BM18D8r/view?usp=sharing)
+More information about this project in the [full report](https://drive.google.com/file/d/1-5WSvB5WNQlwNpneJfvLkyxx9BM18D8r/view?usp=sharing){target="_blank" rel="noopener"}

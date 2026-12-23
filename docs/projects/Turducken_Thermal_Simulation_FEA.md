@@ -226,6 +226,6 @@ Burnt turkey dropped by more than half. The trade-off is the stuffing, which goe
 - Treating each layer as homogeneous ignores skin and uneven fat, which would change local heating.
 - Adding heat from the inside trades burnt turkey for burnt stuffing, so where the skewers go matters as much as how much heat they put out.
 
-More information about this project in the [full report](https://drive.google.com/file/d/1jCSM1BpuHARLJvr6aD05eFfHcWGtPmnc/view?usp=sharing)
+More information about this project in the [full report](https://drive.google.com/file/d/1jCSM1BpuHARLJvr6aD05eFfHcWGtPmnc/view?usp=sharing){target="_blank" rel="noopener"}
 
 <br>

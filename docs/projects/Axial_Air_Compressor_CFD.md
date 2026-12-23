@@ -217,6 +217,6 @@ Built fully Parametric CAD Model in Onshape with ability to rapidly adjust the f
  
 <br><br>
 
-More information about this project in the [full report](https://drive.google.com/file/d/1QVX39FOOw6npelVQ_BAIDXQUUlno0JuK/view?usp=drive_link)
+More information about this project in the [full report](https://drive.google.com/file/d/1QVX39FOOw6npelVQ_BAIDXQUUlno0JuK/view?usp=drive_link){target="_blank" rel="noopener"}
 <br>
-[Original Assignment](https://drive.google.com/file/d/12JTfVGm5Dggs_krdk6svhqtvWRtSXwW-/view?usp=sharing)
+[Original Assignment](https://drive.google.com/file/d/12JTfVGm5Dggs_krdk6svhqtvWRtSXwW-/view?usp=sharing){target="_blank" rel="noopener"}

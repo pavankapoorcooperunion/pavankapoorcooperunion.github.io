@@ -95,5 +95,191 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
 <a href="/">← Back to Projects</a>
 </p>
 <h1 id="supersonic-ramjet-engine">Supersonic Ramjet Engine</h1>
+<figure>
+<img src="../Ramjet/profile.webp"
+alt="Stylized profile at Mach 3.25, colored by static temperature. The combustor is cut shorter (break marks) to fit." />
+<figcaption aria-hidden="true">Stylized profile at Mach 3.25, colored by
+static temperature. The combustor is cut shorter (break marks) to
+fit.</figcaption>
+</figure>
+<figure>
+<img src="../Ramjet/profile_full.webp"
+alt="Full-length profile to scale. Black: body. Blue: cowl. Red dashed: oblique shock. Magenta: normal shock. Thin blue: nozzle characteristics." />
+<figcaption aria-hidden="true">Full-length profile to scale. Black:
+body. Blue: cowl. Red dashed: oblique shock. Magenta: normal shock. Thin
+blue: nozzle characteristics.</figcaption>
+</figure>
+<p>A 2D hydrogen-fueled ramjet designed for flight at Mach 2.75–3.25 at
+55,000 ft. I wrote two MATLAB scripts: one sizes the engine station by
+station at Mach 3.25, and the other runs that fixed geometry across the
+full Mach range.</p>
+<p>Solo final project for ME 433 (Rocket Science), fall 2026.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<tbody>
+<tr>
+<td><strong>Fuel</strong></td>
+<td>Hydrogen, equivalence ratio 0.4 at the design point</td>
+</tr>
+<tr>
+<td><strong>Size</strong></td>
+<td>60.4 m long, 3.91 m high, 500 kg/s of air per meter of depth</td>
+</tr>
+<tr>
+<td><strong>Net thrust</strong></td>
+<td>137 kN at Mach 2.75 to 253 kN at Mach 3.25, per meter of depth</td>
+</tr>
+<tr>
+<td><strong>Fuel flow</strong></td>
+<td>2.90 to 5.83 kg/s of H₂</td>
+</tr>
+</tbody>
+</table>
+<h2 id="design-station-by-station">Design, Station by Station</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Section</th>
+<th>Model</th>
+<th>Result at Mach 3.25</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inlet</td>
+<td>Single 20° ramp, oblique shock on the cowl lip, then a normal
+shock</td>
+<td>Mach 0.554 into the diffuser, 50% stagnation pressure recovery</td>
+</tr>
+<tr>
+<td>Diffuser</td>
+<td>Quasi-1D isentropic</td>
+<td>Mach 0.224 into the flameholder, 10.3 m long</td>
+</tr>
+<tr>
+<td>Flameholder</td>
+<td>Given pressure drop, ΔP/P = 0.81γM²</td>
+<td>5.3% stagnation pressure loss</td>
+</tr>
+<tr>
+<td>Combustor</td>
+<td>Rayleigh flow, given burn time model</td>
+<td>33.5 m long, sized at Mach 2.75</td>
+</tr>
+<tr>
+<td>Converging section</td>
+<td>Quasi-1D isentropic, choked throat</td>
+<td>2.73 m throat height</td>
+</tr>
+<tr>
+<td>Nozzle</td>
+<td>2D method of characteristics, 40 characteristics</td>
+<td>Exit Mach 1.66</td>
+</tr>
+</tbody>
+</table>
+<p>The burn time grows quickly at lower pressure and temperature. At
+Mach 2.75 the fuel needs 132 ms to burn instead of 56 ms, so the slowest
+case sets the combustor length.</p>
+<figure>
+<img src="../Ramjet/moc_nozzle.webp"
+alt="Minimum-length nozzle designed with the method of characteristics" />
+<figcaption aria-hidden="true">Minimum-length nozzle designed with the
+method of characteristics</figcaption>
+</figure>
+<h2 id="axial-distributions">Axial Distributions</h2>
+<table class="gallery">
+<tr>
+<td style="width:50%">
+<img src="../Ramjet/dist_pressure.webp" alt="Pressure vs axial position"/>
+</td>
+<td style="width:50%">
+<img src="../Ramjet/dist_temperature.webp" alt="Temperature vs axial position"/>
+</td>
+</tr>
+<tr>
+<td style="width:50%">
+<img src="../Ramjet/dist_stag_pressure.webp" alt="Stagnation pressure vs axial position"/>
+</td>
+<td style="width:50%">
+<img src="../Ramjet/dist_stag_temperature.webp" alt="Stagnation temperature vs axial position"/>
+</td>
+</tr>
+</table>
+<p style="text-align:center;">
+<em>Pressure, temperature, stagnation pressure and stagnation
+temperature along the engine at Mach 2.75, 3.00 and 3.25.</em>
+</p>
+<p>Stagnation pressure drops only at the shocks, the flameholder and the
+combustor. Stagnation temperature rises only in the combustor.</p>
+<h2 id="performance-across-mach-numbers">Performance Across Mach
+Numbers</h2>
+<p>With the geometry fixed, the fuel flow at each Mach number is set to
+keep the nozzle at its design entrance Mach number.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Flight Mach</th>
+<th>Air (kg/s)</th>
+<th>H₂ (kg/s)</th>
+<th>Equivalence ratio</th>
+<th>Net thrust (kN)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.75</td>
+<td>373</td>
+<td>2.90</td>
+<td>0.267</td>
+<td>137</td>
+</tr>
+<tr>
+<td>3.00</td>
+<td>435</td>
+<td>4.18</td>
+<td>0.330</td>
+<td>191</td>
+</tr>
+<tr>
+<td>3.25</td>
+<td>500</td>
+<td>5.83</td>
+<td>0.400</td>
+<td>253</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img src="../Ramjet/thrust.webp"
+alt="Net thrust per meter of depth across the flight Mach range" />
+<figcaption aria-hidden="true">Net thrust per meter of depth across the
+flight Mach range</figcaption>
+</figure>
+<p>Thrust nearly doubles across the range: the fixed inlet captures more
+air, and each kilogram of air can take more heat.</p>
+<p>The model is inviscid, so friction in the long combustor would cut
+into these numbers. The peak temperature of 1960 K is also above the
+melting point of titanium. Several weaker oblique shocks in the inlet
+would recover more than 50% of the stagnation pressure and would be the
+first improvement.</p>
+<p>More information about this project in the <a
+href="https://drive.google.com/file/d/1jLESGS6L1eDNfhfN9Z1PJxEiFuJ-RYTS/view?usp=sharing"
+target="_blank" rel="noopener">full report</a></p>
 </body>
 </html>

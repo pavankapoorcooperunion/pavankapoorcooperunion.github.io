@@ -94,3 +94,84 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
 
 
 # Speaker Design
+
+<table class="gallery">
+  <tr>
+    <td style="width:50%"><img src="../Speaker/speaker_front.jpg" alt="Finished 3D printed desktop speaker"/></td>
+    <td style="width:50%"><img src="../Speaker/cad_section.webp" alt="Section view of the enclosure CAD with the integrated port"/></td>
+  </tr>
+</table>
+
+<p style="text-align:center;"><em>Finished speaker (left) and a section of the enclosure CAD showing the integrated port (right).</em></p>
+
+A ported desktop speaker built around a single 3" full-range driver. I measured the driver myself, sized the enclosure and port with an equivalent circuit model, and 3D printed the enclosure in one piece.
+
+Solo final project for ME 493 (Electroacoustic Transducer Design), fall 2026.
+
+| | |
+|---|---|
+| **Driver** | Dayton Audio PC83-4, 3" full-range |
+| **Enclosure** | 3.53 L net volume, printed in one piece in PLA |
+| **Port** | 25 mm diameter × 85 mm long, tuned to about 70 Hz |
+| **Print** | Bambu Lab P1S, 0.6 mm nozzle, 10 h 44 min, 800 g |
+| **Parts cost** | $136, including the amplifier |
+
+## Driver Parameters
+
+I measured the driver's impedance in free air with an NI USB-4431 DAQ and a sine sweep, then repeated the sweep with known masses added to the cone to separate the moving mass from the suspension compliance.
+
+| Parameter | Measured | Datasheet |
+|---|---|---|
+| Resonance, f₀ | 106 Hz | 80.1 Hz |
+| Total Q, Qₜ | 0.588 | 0.54 |
+| Compliance, Cₘ | 0.618 mm/N | 1.47 mm/N |
+| Voice coil resistance, Rₑ | 5.40 Ω | 3.9 Ω |
+
+The Q values matched the datasheet within about 9%. The new driver's suspension was much stiffer than the datasheet's broken-in value, which raised the resonance by 26 Hz. I used the measured values for the design.
+
+## Enclosure and Port Tuning
+
+The circuit model puts the driver, the air in the box and the port into one acoustic circuit. I varied the box volume and the port's diameter and length in the model to get the flattest response that would still print.
+
+![Modeled response of the final design: flat within a few dB from about 100 Hz to 4 kHz](../Speaker/tuned_response.webp)
+
+Printing in one piece shaped the design. The enclosure prints driver-face down inside the printer's 256 mm build volume. The port has to be straight, so the enclosure depth limits its length. Fillets are cut off at a 55° overhang so they print without supports.
+
+<table class="gallery">
+  <tr>
+    <td style="width:50%"><img src="../Speaker/enclosure_printed.jpg" alt="3D printed enclosure"/></td>
+    <td style="width:50%"><img src="../Speaker/enclosure_fluff.jpg" alt="Acoustic fill inside the enclosure"/></td>
+  </tr>
+</table>
+
+<p style="text-align:center;"><em>Printed enclosure (left) and acoustic fill inside before closing it up (right).</em></p>
+
+The driver and terminal cup bolt into M4 heat-set inserts, and their gaskets seal the enclosure.
+
+## Testing
+
+<table class="gallery">
+  <tr>
+    <td style="width:33%"><img src="../Speaker/impedance_setup.jpg" alt="Driver impedance measurement setup"/></td>
+    <td style="width:33%"><img src="../Speaker/turntable.jpg" alt="Speaker on the turntable in the anechoic chamber"/></td>
+    <td style="width:33%"><img src="../Speaker/anechoic_mic.jpg" alt="Measurement microphone in the anechoic chamber"/></td>
+  </tr>
+</table>
+
+<p style="text-align:center;"><em>Driver impedance measurement (left), and the speaker on a turntable facing the microphone in the anechoic chamber (center, right).</em></p>
+
+In the anechoic chamber, I measured the on-axis frequency response with the microphone about 2 m away. Then I rotated the speaker from 0° to 180° in 5° steps to measure directivity.
+
+![Measured on-axis response compared with the circuit model](../Speaker/measured_vs_model.webp)
+
+- **Low end:** the port peak around 60–70 Hz and the dip after it show up where the model predicts, though the peak is smaller.
+- **Midrange:** roughly flat from about 110 Hz to 4 kHz, as modeled. The 6 dB rise between 150 Hz and 1 kHz is the baffle step, which the model leaves out.
+- **Highs:** above 7 kHz the cone stops moving as a rigid piston. The response rises instead of rolling off, with a notch near 13 kHz.
+
+![Directivity in octave bands, normalized to the on-axis level](../Speaker/directivity.webp)
+
+The speaker radiates almost equally in all directions up to 250 Hz. Above 500 Hz it gets more directional, and at 8–16 kHz the level falls off within 30° of on-axis. That's fine for a desktop speaker aimed at one listener.
+
+A tweeter and crossover would be the biggest improvement for a next version.
+
+More information about this project in the [full report](https://drive.google.com/file/d/10pRXsHDVOavPnKEsAccid8AAMq5XLmIK/view?usp=sharing){target="_blank" rel="noopener"}

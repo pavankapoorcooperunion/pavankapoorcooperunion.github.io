@@ -307,7 +307,7 @@ footer.contact h2 {
   <div class="cat-head">
   <span class="cat-dot" style="background:#2563eb"></span>
   <h2>Simulation &amp; Analysis</h2>
-  <span class="count">5</span>
+  <span class="count">6</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/Axial_Air_Compressor_CFD.html">
@@ -345,15 +345,13 @@ footer.contact h2 {
   <p>Transient thermal FEA</p>
   </div>
   </a>
-  <!-- hidden until written
   <a class="card" href="projects/Supersonic_Ramjet.html">
   <img class="card-img" src="projects/covers/Supersonic_Ramjet.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Supersonic Ramjet Engine">
   <div class="card-body">
   <h3>Supersonic Ramjet Engine</h3>
-  <p></p>
+  <p>2D hydrogen ramjet for Mach 2.75–3.25, designed in MATLAB</p>
   </div>
   </a>
-  -->
   </div>
 </section>
 
@@ -361,7 +359,7 @@ footer.contact h2 {
   <div class="cat-head">
   <span class="cat-dot" style="background:#a855f7"></span>
   <h2>Class Projects</h2>
-  <span class="count">4</span>
+  <span class="count">5</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/CNC_Machining.html">
@@ -394,15 +392,13 @@ footer.contact h2 {
   </div>
   </a>
   -->
-  <!-- hidden until written
   <a class="card" href="projects/Speaker_Design.html">
   <img class="card-img" src="projects/covers/Speaker_Design.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Speaker Design">
   <div class="card-body">
   <h3>Speaker Design</h3>
-  <p></p>
+  <p>3D printed ported desktop speaker, modeled and tested in an anechoic chamber</p>
   </div>
   </a>
-  -->
   <a class="card" href="projects/Sumo_Robot.html">
   <img class="card-img" src="projects/covers/Sumo_Robot.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Sumo Robot Project">
   <div class="card-body">

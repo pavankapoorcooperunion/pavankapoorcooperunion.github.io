@@ -93,9 +93,9 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
 
 # Cooper Union Motorsports: Formula SAE
 
-![Car](../Images/car.jpg)
+![](../Images/car.jpg){alt="Car"}
 #### Body/Cockpit/Safety System assembly that I designed (excluding frame)
-![Assembly](../Images/ASSEM.png)
+![](../Images/ASSEM.png){alt="Assembly"}
 
 ## Nosecone
 
@@ -136,11 +136,11 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
   </tr>
 </table>
 
-![NC11](../Nosecone/NC11.JPG)
+![](../Nosecone/NC11.JPG){alt="NC11"}
 
 ### Post-Vinyl
 
-![NC12](../Nosecone/NC12.JPG)
+![](../Nosecone/NC12.JPG){alt="NC12"}
 
 ##  Firewall: Electrically and Thermally Insulative, Ballistically Protective
 
@@ -159,7 +159,7 @@ The Firewall is made of a sandwich panel of 6 layers of 200 gsm bidirectional ba
   </tr>
 </table>
 
-![FW3](../Firewall/FW3.webp)
+![](../Firewall/FW3.webp){alt="FW3"}
 
 #### Laser-cut plywood prototype
 <table style="border-collapse: collapse; border: none;">
@@ -186,7 +186,7 @@ The Firewall is made of a sandwich panel of 6 layers of 200 gsm bidirectional ba
 
 #### Post-Processed
 
-![Firewall](../Firewall/FW8.JPG)
+![](../Firewall/FW8.JPG){alt="Firewall"}
 
 ### Upper Firewall Manufacturing
 
@@ -202,7 +202,7 @@ The Firewall is made of a sandwich panel of 6 layers of 200 gsm bidirectional ba
 </table>
 
 #### Post Processed
-![UF4](../Firewall/UFW5.JPG)
+![](../Firewall/UFW5.JPG){alt="UF4"}
 
 ---
 
@@ -219,7 +219,7 @@ The Firewall is made of a sandwich panel of 6 layers of 200 gsm bidirectional ba
 
 ### Impact Attenuator Adhesion
 
-![AIP](../IA_AIP/AIP.JPG)
+![](../IA_AIP/AIP.JPG){alt="AIP"}
 
 ---
 
@@ -244,10 +244,10 @@ The factor of safety for the harness tab is 2.1.
 ## Drivetrain & Accumulator Mounting
 
 #### Drivetrain Mounting Fixture
-![Fixture](../Drivetrain_Accum_Weld/fixture.JPG)
+![](../Drivetrain_Accum_Weld/fixture.JPG){alt="Fixture"}
 
 #### Drivetrain Tabs Tack Welded
-![Tacked](../Drivetrain_Accum_Weld/tack.JPG)
+![](../Drivetrain_Accum_Weld/tack.JPG){alt="Tacked"}
 
 #### My friend and I welding the accumulator Tabs under intense time pressure
-![Accum/weld](../Drivetrain_Accum_Weld/accumweld.JPG)
+![](../Drivetrain_Accum_Weld/accumweld.JPG){alt="Accum/weld"}

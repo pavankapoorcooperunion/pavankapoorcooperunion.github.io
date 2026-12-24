@@ -484,5 +484,41 @@ Contact
 <a href="https://drive.google.com/file/d/1Na3Xy6BOd0DEtm0VT_4_M8vX_TSOggat/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
 </div>
 </footer>
+<!-- Faster project pages: prerender a page when its card is hovered (Chrome/Edge),
+     and once the homepage has finished loading, quietly fetch every project page
+     plus its first two images so the top of each page shows right away when clicked. -->
+<script type="speculationrules">
+{"prerender": [{"where": {"href_matches": "/projects/*"}, "eagerness": "moderate"}]}
+</script>
+<script>
+(function () {
+  var c = navigator.connection;
+  if (c && (c.saveData || /2g/.test(c.effectiveType || ""))) return;
+  function warm() {
+    var urls = [].map.call(document.querySelectorAll('a.card[href^="projects/"]'), function (a) { return a.href; });
+    var i = 0;
+    function next() {
+      if (i >= urls.length) return;
+      var url = urls[i++];
+      fetch(url, { priority: "low" })
+        .then(function (r) { return r.text(); })
+        .then(function (html) {
+          var imgs = new DOMParser().parseFromString(html, "text/html").querySelectorAll("img[src]");
+          return Promise.all([].slice.call(imgs, 0, 2).map(function (img) {
+            return fetch(new URL(img.getAttribute("src"), url), { priority: "low" });
+          }));
+        })
+        .catch(function () {})
+        .then(function () { setTimeout(next, 50); });
+    }
+    next();
+  }
+  function idle() {
+    if (window.requestIdleCallback) requestIdleCallback(warm, { timeout: 3000 });
+    else setTimeout(warm, 1000);
+  }
+  if (document.readyState === "complete") idle(); else window.addEventListener("load", idle);
+})();
+</script>
 </body>
 </html>

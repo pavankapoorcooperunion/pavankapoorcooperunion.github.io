@@ -1,3 +1,8 @@
+---
+ogtitle: "Speaker Design — Pavan Kapoor"
+description: "3D printed ported desktop speaker, modeled and tested in an anechoic chamber"
+image: "https://pavankapoor.com/projects/covers/Speaker_Design.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

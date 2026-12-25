@@ -1,3 +1,8 @@
+---
+ogtitle: "Turducken Thermal Simulation — Pavan Kapoor"
+description: "Transient thermal FEA"
+image: "https://pavankapoor.com/projects/covers/Turducken_Thermal_Simulation_FEA.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

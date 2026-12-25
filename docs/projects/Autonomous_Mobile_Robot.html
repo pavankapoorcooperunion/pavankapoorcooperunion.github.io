@@ -3,6 +3,16 @@
 <head>
 <meta charset="utf-8">
 <title>Autonomous_Mobile_Robot</title>
+<meta property="og:title" content="Autonomous Mobile Robot — Pavan Kapoor">
+<meta property="og:site_name" content="Pavan Kapoor">
+<meta property="og:type" content="website">
+<meta name="description" content="Mecanum robot that finds an IR target, shoots a ping pong ball, and docks itself">
+<meta property="og:description" content="Mecanum robot that finds an IR target, shoots a ping pong ball, and docks itself">
+<meta property="og:image" content="https://pavankapoor.com/projects/covers/Autonomous_Mobile_Robot.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -95,5 +105,135 @@ table:not(.gallery):not(:has(img)) th { border-bottom: 2px solid #cbd5e1; }
 <a href="/">← Back to Projects</a>
 </p>
 <h1 id="autonomous-mobile-robot">Autonomous Mobile Robot</h1>
+<table class="gallery">
+<tr>
+<td style="width:50%">
+<img src="../AMR/robot_photo.jpg" alt="Finished autonomous mobile robot in the arena"/>
+</td>
+<td style="width:50%">
+<img src="../AMR/cad_assembly.webp" alt="Full CAD assembly of the robot"/>
+</td>
+</tr>
+</table>
+<p style="text-align:center;">
+<em>Finished robot in the arena (left) and the full CAD assembly
+(right).</em>
+</p>
+<p>An autonomous robot built for the 2026 Cooper Union Robot Tank
+Battle. On each run it leaves its home dock, drives around randomly
+placed obstacles, finds the opponent’s IR beacon, fires a ping pong ball
+at it, and backs into its dock to be reloaded by hand. No map is allowed
+and nothing can be sent to the robot during a run.</p>
+<p>Team project for ME 412 (Autonomous Mobile Robots), fall 2026.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<tbody>
+<tr>
+<td><strong>Size limit</strong></td>
+<td>1 ft × 1 ft × 10 in</td>
+</tr>
+<tr>
+<td><strong>Drive</strong></td>
+<td>Four 12 V encoded worm-gear motors, 97 mm Mecanum wheels</td>
+</tr>
+<tr>
+<td><strong>Sensing</strong></td>
+<td>Six VL53L0X time-of-flight sensors, three IR phototransistors,
+MPU-6050 IMU</td>
+</tr>
+<tr>
+<td><strong>Launcher</strong></td>
+<td>Machined aluminum flywheel on a 775 motor, servo release gate</td>
+</tr>
+<tr>
+<td><strong>Controller</strong></td>
+<td>ESP32-S3, C with ESP-IDF and FreeRTOS</td>
+</tr>
+<tr>
+<td><strong>Parts cost</strong></td>
+<td>$137.23</td>
+</tr>
+</tbody>
+</table>
+<h2 id="mechanical-design">Mechanical Design</h2>
+<p><img src="../AMR/exploded.webp" style="width:70%"
+alt="Exploded view of the four chassis layers, launcher and top hat" /></p>
+<p>The chassis is four 3D printed PLA layers held together with brass
+heat-set inserts, so the upper layers come off for battery swaps and
+wiring fixes.</p>
+<ul>
+<li><strong>Bottom layer:</strong> motors, battery and motor driver,
+kept low for a low center of gravity. Corner cutouts tuck the wheels
+inside the footprint.</li>
+<li><strong>Middle layer:</strong> a sensor ring with angled pockets for
+the distance and IR sensors, above the wheels.</li>
+<li><strong>Top layer:</strong> closes the electronics bay and gives a
+rigid deck for the launcher.</li>
+<li><strong>Launcher and top hat:</strong> a fixed chute that holds one
+ball, plus the plate that carries the competition IR beacon.</li>
+</ul>
+<p>The robot aims by turning the whole chassis instead of using a
+turret. The motor couplers were machined from stainless hex stock
+because printed couplers strip under Mecanum loads and hard
+reversals.</p>
+<table class="gallery">
+<tr>
+<td style="width:50%">
+<img src="../AMR/launcher.webp" alt="Launcher chute and servo gate highlighted in CAD"/>
+</td>
+<td style="width:50%">
+<img src="../AMR/flywheel.webp" alt="Machined aluminum flywheel highlighted in CAD"/>
+</td>
+</tr>
+</table>
+<p style="text-align:center;">
+<em>Gravity-fed launcher chute with servo gate (left) and the
+lathe-turned aluminum flywheel (right).</em>
+</p>
+<p>The flywheel was turned on a lathe for balance at high RPM, and its
+mass keeps it from bogging down when the ball drops in. This gave flat,
+repeatable shots under the 1 ft height limit.</p>
+<h2 id="sensing-and-control">Sensing and Control</h2>
+<p><img src="../AMR/sensor_layout.webp" style="width:55%"
+alt="Top-down layout of the six distance sensor directions and three IR sensors" /></p>
+<p>Background tasks read every sensor and keep the latest values in
+memory, while a 4 Hz decision loop picks what to do: shoot, avoid,
+cruise, or go home. A watchdog stops the wheels if drive commands ever
+stall.</p>
+<p><img src="../AMR/state_flow.webp"
+alt="Match flow: start, side-step, hunt, shoot, go home" /></p>
+<ul>
+<li><strong>Avoiding obstacles:</strong> the robot commits to one turn
+direction and uses separate blocked (310 mm) and clear (400 mm)
+thresholds, so it doesn’t twitch back and forth along a wall.</li>
+<li><strong>Targeting:</strong> the distance sensors’ own IR reflects
+off white walls, so IR readings are split into tiers. Weak readings spin
+up the flywheel, medium ones fire only with clear space ahead, and
+strong ones fire right away. Shots facing within ±40° of our own wall
+are blocked.</li>
+<li><strong>Docking:</strong> wheel slip makes encoder odometry drift,
+so the robot backs toward its home wall on gyro heading, slides along
+the wall until the rear IR sensor finds the home beacon, and checks
+three conditions before calling itself docked.</li>
+</ul>
+<h2 id="testing-and-results">Testing and Results</h2>
+<p>The biggest early problem was the ESP32 browning out and the motor
+driver locking the I²C bus whenever the motors reversed. Moving the
+motor driver onto its own bus and powering the ESP32 from a separate
+supply fixed both. Other fixes from bench and arena testing:</p>
+<ul>
+<li>Slowed motor commands to 4 Hz after the driver dropped direction
+changes at 50 Hz.</li>
+<li>Added an integral term to heading hold to stop the robot pulling to
+one side.</li>
+<li>Kept the wheels stopped while the flywheel spins up to avoid battery
+sag.</li>
+</ul>
+<p>In the final competition the robot met all of the autonomous behavior
+requirements. Over four rounds we lost three and tied one, improving
+each round as we tuned thresholds between runs.</p>
 </body>
 </html>

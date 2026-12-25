@@ -1,3 +1,8 @@
+---
+ogtitle: "Table Design in APDL — Pavan Kapoor"
+description: "Structural design and analysis in ANSYS APDL"
+image: "https://pavankapoor.com/projects/covers/Table_Design_APDL.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

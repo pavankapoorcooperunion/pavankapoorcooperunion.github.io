@@ -1,3 +1,8 @@
+---
+ogtitle: "Supersonic Ramjet Engine — Pavan Kapoor"
+description: "2D hydrogen ramjet for Mach 2.75–3.25, designed in MATLAB"
+image: "https://pavankapoor.com/projects/covers/Supersonic_Ramjet.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

@@ -1,3 +1,8 @@
+---
+ogtitle: "Windmill Tower Design — Pavan Kapoor"
+description: "Structural FEA"
+image: "https://pavankapoor.com/projects/covers/Windmill_Tower_Design_FEA.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

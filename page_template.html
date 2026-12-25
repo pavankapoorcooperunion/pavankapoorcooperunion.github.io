@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>$pagetitle$</title>
+$if(ogtitle)$
+<meta property="og:title" content="$ogtitle/nowrap$">
+<meta property="og:site_name" content="Pavan Kapoor">
+<meta property="og:type" content="website">
+$endif$
+$if(description)$
+<meta name="description" content="$description/nowrap$">
+<meta property="og:description" content="$description/nowrap$">
+$endif$
+$if(image)$
+<meta property="og:image" content="$image$">
+<meta name="twitter:card" content="summary_large_image">
+$endif$
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+$body$
+</body>
+</html>

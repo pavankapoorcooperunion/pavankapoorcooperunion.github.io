@@ -1,3 +1,8 @@
+---
+ogtitle: "CNC Lathe Retrofit — Pavan Kapoor"
+description: "Design and fabrication project"
+image: "https://pavankapoor.com/projects/covers/CNC_Lathe_Retrofit.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -184,7 +189,7 @@ The first part cut on the finished machine:
 
 ### Final Build
 
-The finished machine — nicknamed "Spindlerella" — keeps the original Hardinge headstock and spindle while adding fully motorized X and Z axes and the automatic tool changer, shown here on display at Cooper Union's end-of-year show.
+The finished machine — nicknamed "Spinderella" — keeps the original Hardinge headstock and spindle while adding fully motorized X and Z axes and the automatic tool changer, shown here on display at Cooper Union's end-of-year show.
 
 ![Finished CNC lathe retrofit on display](../Lathe/Lathe_Final_pic2_web.JPG)
 

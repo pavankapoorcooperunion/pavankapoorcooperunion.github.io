@@ -1,3 +1,8 @@
+---
+ogtitle: "Cookie Cutter Press — Pavan Kapoor"
+description: "Custom shape cookie cutter press, two build iterations"
+image: "https://pavankapoor.com/projects/covers/Cookie_Cutter_Press.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

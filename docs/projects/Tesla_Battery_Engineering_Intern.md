@@ -1,3 +1,8 @@
+---
+ogtitle: "Tesla — Pavan Kapoor"
+description: "Battery Engineering Intern"
+image: "https://pavankapoor.com/projects/covers/Tesla_Battery_Engineering_Intern.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

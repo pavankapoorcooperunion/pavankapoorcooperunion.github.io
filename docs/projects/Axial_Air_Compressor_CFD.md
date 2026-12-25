@@ -1,3 +1,8 @@
+---
+ogtitle: "Axial Air Compressor CFD — Pavan Kapoor"
+description: "Multi-stage axial compressor for a turbofan engine"
+image: "https://pavankapoor.com/projects/covers/Axial_Air_Compressor_CFD.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

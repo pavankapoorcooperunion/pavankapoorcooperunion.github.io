@@ -1,3 +1,8 @@
+---
+ogtitle: "VTOL Drone for Wildfire Response — Pavan Kapoor"
+description: "VFS DBVF Competition · Placed 5th of 20 teams"
+image: "https://pavankapoor.com/projects/covers/VTOL_Drone_Wildfire_Response.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

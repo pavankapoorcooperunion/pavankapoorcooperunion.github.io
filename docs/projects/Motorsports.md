@@ -1,3 +1,8 @@
+---
+ogtitle: "Cooper Union Motorsports: Formula SAE — Pavan Kapoor"
+description: "Nosecone, firewall, anti-intrusion plate, harness tabs, drivetrain & accumulator mounting"
+image: "https://pavankapoor.com/projects/covers/Motorsports.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

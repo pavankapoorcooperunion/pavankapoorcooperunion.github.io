@@ -1,3 +1,8 @@
+---
+ogtitle: "Automotive Heat Exchanger CFD — Pavan Kapoor"
+description: "Oil-to-air heat exchanger design"
+image: "https://pavankapoor.com/projects/covers/Automotive_Heat_Exchanger_CFD.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

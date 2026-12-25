@@ -1,3 +1,8 @@
+---
+ogtitle: "Sumo Robot Project — Pavan Kapoor"
+description: "Custom overmolded wheels, ground-effect downforce fan, 3D printed chassis"
+image: "https://pavankapoor.com/projects/covers/Sumo_Robot.jpg"
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">

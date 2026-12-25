@@ -1,3 +1,7 @@
+---
+ogtitle: "Pavan Kapoor — Engineering Projects"
+description: "Mechanical engineering projects by Pavan Kapoor at The Cooper Union: Formula SAE, CFD, FEA, robotics, and battery engineering internships at Tesla and Beta Technologies."
+---
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -359,7 +363,7 @@ footer.contact h2 {
   <div class="cat-head">
   <span class="cat-dot" style="background:#a855f7"></span>
   <h2>Class Projects</h2>
-  <span class="count">5</span>
+  <span class="count">6</span>
   </div>
   <div class="grid">
   <a class="card" href="projects/CNC_Machining.html">
@@ -383,15 +387,13 @@ footer.contact h2 {
   <p>Custom shape cookie cutter press, two build iterations</p>
   </div>
   </a>
-  <!-- hidden until written
   <a class="card" href="projects/Autonomous_Mobile_Robot.html">
   <img class="card-img" src="projects/covers/Autonomous_Mobile_Robot.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Autonomous Mobile Robot">
   <div class="card-body">
   <h3>Autonomous Mobile Robot</h3>
-  <p></p>
+  <p>Mecanum robot that finds an IR target, shoots a ping pong ball, and docks itself</p>
   </div>
   </a>
-  -->
   <a class="card" href="projects/Speaker_Design.html">
   <img class="card-img" src="projects/covers/Speaker_Design.jpg" onerror="this.onerror=null;this.src='projects/covers/placeholder.svg'" alt="Speaker Design">
   <div class="card-body">
